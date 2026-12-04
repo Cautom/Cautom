@@ -17,6 +17,8 @@ I enjoy building gameplay systems, turning ideas into playable projects and impr
 ### 🎵 Best Music 1v1 — UEFN / Verse
 **Independent Fortnite project · 2026**
 
+![Best Music 1v1](MapaMusica.png)
+
 A 1v1 Fortnite experience built with UEFN and Verse featuring interactive music, custom crosshair, health controls, VIP backgrounds, custom FOV and instant respawn.
 
 - **1.7M+ minutes played**
@@ -24,7 +26,7 @@ A 1v1 Fortnite experience built with UEFN and Verse featuring interactive music,
 - **140 all-time peak players**
 - Built with **UEFN & Verse**
 
-[View map on Fortnite.GG](https://fortnite.gg/island/6828-4045-6854)
+[View map on Fortnite.GG](https://fortnite.gg/island/6828-4045-6854) · [Project details](projects/best-music-1v1.md)
 
 ---
 
