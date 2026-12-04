@@ -158,6 +158,20 @@ Cooperative e-commerce simulator currently in development. The project is being 
 
 > Currently kept private while in active development.
 
+## YouTube / Content Creation
+
+![YouTube channel analytics](EstadisticasYoutube.png)
+
+I also manage a Fortnite-focused YouTube channel, handling content selection, editing, publishing and performance analysis independently.
+
+- **3.2M views in 28 days**
+- **+1.2K subscribers in that period**
+- **12.2K watch hours**
+- **3,812 total subscribers** at the time of the analytics capture
+
+[View YouTube channel](https://www.youtube.com/@caut-fn)
+
+
 ## Technologies
 
 **Languages & scripting**
