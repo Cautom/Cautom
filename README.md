@@ -1,40 +1,133 @@
 # Tomás Caut Alvarez
 
-Game Development student at UADE in Buenos Aires, Argentina.
+Game Development student at **UADE** in Buenos Aires, Argentina.
 
-I enjoy building systems, turning ideas into playable projects and learning by doing. I am currently focused on strengthening my skills through university projects and independent game development.
+I enjoy building gameplay systems, turning ideas into playable projects and improving them through iteration. This profile is a portfolio of my work across **C++, C#, Unity, UEFN and Verse**.
 
 ## About me
 
 - 18 years old
-- Studying **Licenciatura en Desarrollo de Videojuegos** at UADE
+- Studying **Licenciatura en Desarrollo de Videojuegos**
 - Completed my first university year with **10/10 subjects passed**
 - First-year average: **8.2**
-- Interested in gameplay programming, systems design and game development
+- Interested in gameplay programming, systems design, multiplayer and shipping playable projects
+
+## Featured projects
+
+### 🎵 Best Music 1v1 — UEFN / Verse
+**Independent Fortnite project · 2026**
+
+A 1v1 Fortnite experience built with UEFN and Verse featuring interactive music, custom crosshair, health controls, VIP backgrounds, custom FOV and instant respawn.
+
+- **1.7M+ minutes played**
+- **685+ favorites**
+- **140 all-time peak players**
+- Built with **UEFN & Verse**
+
+[View map on Fortnite.GG](https://fortnite.gg/island/6828-4045-6854)
+
+---
+
+### 📈 Best Music 1v1 — Fortnite / UEFN
+**Independent Fortnite project · 2024**
+
+Published 1v1 build-fight experience that went through multiple updates and iterations after release.
+
+- **6.3M+ minutes played**
+- **1.4K+ favorites**
+- **96 all-time peak players**
+
+[View map on Fortnite.GG](https://fortnite.gg/island/6366-3251-5518)
+
+---
+
+### ⚽ Pong Mundialista — C++ / SDL
+**Programming project · 2026**
+
+A single-player Pong game with a football theme, developed in C++ with SDL.
+
+Implemented:
+- Game loop and multiple game states
+- Player vs CPU gameplay with basic AI
+- Collision and scoring systems
+- Match timer and HUD
+- Menu, controls and result screens
+- Audio and image assets
+- CSV result logging
+- “Gol de Oro” mechanic for double-value goals
+
+[Project details](projects/pong-mundialista.md)
+
+---
+
+### 🎮 Character Selector — C++ / SDL
+**Programming project · 2026**
+
+Character-selection interface built in C++ with SDL, using file-driven character data and dynamic resource loading.
+
+Implemented:
+- Character list loaded from a text file
+- Dynamic vectors for character data and resources
+- PNG and audio loading
+- Menu navigation and selection state
+- Character removal and confirmation flow
+- Separate selection/loading states
+
+[Project details](projects/character-selector.md)
+
+---
+
+### 🕵️ SILENZZZ — Unity / C#
+**Game development project · 2026**
+
+2D stealth/puzzle game developed in Unity. The project focuses on enemy behaviour, level-state logic, UI, collectibles and testing.
+
+Key areas:
+- Gameplay programming in C#
+- Enemy detection and behaviour
+- State management
+- UI and level flow
+- NUnit EditMode tests
+- Git-based team workflow
+
+> Full public project page coming as the project is prepared for portfolio.
+
+---
+
+### 🛒 CEO of Nothing — Unity / C#
+**Independent project · In development**
+
+Cooperative e-commerce simulator currently in development. The project is being used to deepen my experience with larger Unity systems, multiplayer architecture and persistent game state.
+
+> Currently kept private while in active development.
 
 ## Technologies
 
-- Unity
+**Languages**
+- C++
 - C#
-- UEFN
 - Verse
+
+**Engines & tools**
+- Unity
+- UEFN
+- SDL
 - Git
 
-## What I work on
-
+**Areas I am building experience in**
 - Gameplay systems
-- Game state management
+- State machines
 - UI integration
-- Progression and economy systems
-- Multiplayer and cooperative game concepts
+- Economy and progression systems
+- Multiplayer concepts
+- Persistence
 - Testing and debugging
-- Independent game projects
 
 ## Current focus
 
-I am currently building and improving projects in both **Unity** and **UEFN**, with the goal of developing a strong game development portfolio over the next few years.
+I am continuing to build independent and university projects while developing a stronger technical game-development portfolio.
 
 ## Contact
 
 - Buenos Aires, Argentina
-- Email: tomycaut@gmail.com
+- Email: **tomycaut@gmail.com**
