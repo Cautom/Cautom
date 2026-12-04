@@ -2,7 +2,11 @@
 
 **Narrative Game · Ren'Py · 2026**
 
+![Double Knockout menu](../DobleKnockOut.png)
+
 Double Knockout is a narrative-driven game centered on Martín and Julián, two characters whose lives become intertwined after a body-swap premise.
+
+[Download Windows Build](https://github.com/Cautom/Cautom/releases/download/double-knockout-v1.0/DobleKnockout-2.3.8-pc.zip)
 
 ## My contribution
 
@@ -14,6 +18,17 @@ I was responsible for the project's full narrative and visual production:
 - Maintained character and visual continuity
 - Adapted the written script into a playable **Ren'Py** experience
 - Revised and polished the project through multiple iterations
+
+## Gallery
+
+<p align="center">
+  <img src="../DobleKnockOut2.png" width="48%" />
+  <img src="../DobleKnockOut3.png" width="48%" />
+</p>
+
+<p align="center">
+  <img src="../DobleKnockOut4.png" width="70%" />
+</p>
 
 ## Narrative work
 
