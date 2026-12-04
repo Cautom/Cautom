@@ -88,7 +88,7 @@ My contribution:
 - Adapted the written narrative into a playable experience in **Ren'Py**
 - Iterated on the project through revisions and final polish
 
-[Project details](projects/double-knockout.md)
+[Download Windows Build](https://github.com/Cautom/Cautom/releases/download/double-knockout-v1.0/DobleKnockout-2.3.8-pc.zip) · [Project details](projects/double-knockout.md)
 
 ---
 
@@ -105,7 +105,7 @@ Key areas:
 - NUnit EditMode tests
 - Git-based team workflow
 
-> Full public project page coming as the project is prepared for portfolio.
+[Download Windows Build](https://github.com/Cautom/Cautom/releases/download/silenzzz-v1.0/Silenzzz.Videogame.zip)
 
 ---
 
