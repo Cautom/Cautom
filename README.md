@@ -2,7 +2,7 @@
 
 Game Development student at **UADE** in Buenos Aires, Argentina.
 
-I enjoy building gameplay systems, turning ideas into playable projects and improving them through iteration. This profile is a portfolio of my work across **C++, C#, Unity, UEFN and Verse**.
+I enjoy building gameplay systems, turning ideas into playable projects and improving them through iteration. This profile is a portfolio of my work across **C++, C#, Unity, UEFN, Verse and narrative game development**.
 
 ## About me
 
@@ -10,7 +10,7 @@ I enjoy building gameplay systems, turning ideas into playable projects and impr
 - Studying **Licenciatura en Desarrollo de Videojuegos**
 - Completed my first university year with **10/10 subjects passed**
 - First-year average: **8.2**
-- Interested in gameplay programming, systems design, multiplayer and shipping playable projects
+- Interested in gameplay programming, systems design, narrative and shipping playable projects
 
 ## Featured projects
 
@@ -38,6 +38,40 @@ Published 1v1 build-fight experience that went through multiple updates and iter
 - **96 all-time peak players**
 
 [View map on Fortnite.GG](https://fortnite.gg/island/6366-3251-5518)
+
+---
+
+### 🥋 Double Knockout — Narrative Game / Ren'Py
+**Narrative project · 2026**
+
+A narrative-driven game developed around the story of Martín and Julián, two characters whose lives collide and become intertwined after a body-swap premise.
+
+My contribution:
+- Wrote the **entire script**
+- Created and managed **all visual assets**
+- Developed scenes, dialogue and narrative structure
+- Maintained character and visual continuity across the project
+- Adapted the written narrative into a playable experience in **Ren'Py**
+- Iterated on the project through revisions and final polish
+
+[Project details](projects/double-knockout.md)
+
+---
+
+### 🕵️ SILENZZZ — Unity / C#
+**Game development project · 2026**
+
+2D stealth/puzzle game developed in Unity. The project focuses on enemy behaviour, level-state logic, UI, collectibles and testing.
+
+Key areas:
+- Gameplay programming in C#
+- Enemy detection and behaviour
+- State management
+- UI and level flow
+- NUnit EditMode tests
+- Git-based team workflow
+
+> Full public project page coming as the project is prepared for portfolio.
 
 ---
 
@@ -77,23 +111,6 @@ Implemented:
 
 ---
 
-### 🕵️ SILENZZZ — Unity / C#
-**Game development project · 2026**
-
-2D stealth/puzzle game developed in Unity. The project focuses on enemy behaviour, level-state logic, UI, collectibles and testing.
-
-Key areas:
-- Gameplay programming in C#
-- Enemy detection and behaviour
-- State management
-- UI and level flow
-- NUnit EditMode tests
-- Git-based team workflow
-
-> Full public project page coming as the project is prepared for portfolio.
-
----
-
 ### 🛒 CEO of Nothing — Unity / C#
 **Independent project · In development**
 
@@ -103,10 +120,11 @@ Cooperative e-commerce simulator currently in development. The project is being 
 
 ## Technologies
 
-**Languages**
+**Languages & scripting**
 - C++
 - C#
 - Verse
+- Ren'Py
 
 **Engines & tools**
 - Unity
@@ -120,12 +138,13 @@ Cooperative e-commerce simulator currently in development. The project is being 
 - UI integration
 - Economy and progression systems
 - Multiplayer concepts
+- Narrative design
 - Persistence
 - Testing and debugging
 
 ## Current focus
 
-I am continuing to build independent and university projects while developing a stronger technical game-development portfolio.
+I am continuing to build independent and university projects while developing a stronger game-development portfolio across programming, systems and narrative.
 
 ## Contact
 
