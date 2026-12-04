@@ -41,6 +41,40 @@ Published 1v1 build-fight experience that went through multiple updates and iter
 
 ---
 
+### 🧠 Guess the Brainrot — UEFN / Verse
+**Independent Fortnite project · In development**
+
+Tycoon / collection / guessing experience currently being developed in UEFN.
+
+Current systems include:
+- Economy and income-per-second progression
+- Egg purchasing and timed hatching
+- Brainrot collection and slot management
+- Selling and upgrading
+- Rebirth progression
+- Persistence for money, income, rebirths, slots and hatch timers
+- HUD and collection-index UI
+- Verse-driven gameplay systems
+
+> In active development.
+
+---
+
+### ⚔️ Zone Wars All Update — UEFN
+**Independent Fortnite project · In development**
+
+Active UEFN project focused on rebuilding and updating a Zone Wars experience with a cleaner structure, polished presentation and revised gameplay setup.
+
+Current work includes:
+- Level restructuring and layout cleanup
+- UI and leaderboard presentation
+- Gameplay-area organization
+- Iterative map polishing and validation
+
+> In active development.
+
+---
+
 ### 🥋 Double Knockout — Narrative Game / Ren'Py
 **Narrative project · 2026**
 
