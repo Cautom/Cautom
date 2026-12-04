@@ -78,6 +78,8 @@ Current work includes:
 ### 🥋 Double Knockout — Narrative Game / Ren'Py
 **Narrative project · 2026**
 
+![Double Knockout menu](DobleKnockOut.png)
+
 A narrative-driven game developed around the story of Martín and Julián, two characters whose lives collide and become intertwined after a body-swap premise.
 
 My contribution:
@@ -95,6 +97,8 @@ My contribution:
 ### 🕵️ SILENZZZ — Unity / C#
 **Game development project · 2026**
 
+![SILENZZZ menu](Silenzzz1.png)
+
 2D stealth/puzzle game developed in Unity. The project focuses on enemy behaviour, level-state logic, UI, collectibles and testing.
 
 Key areas:
@@ -105,7 +109,7 @@ Key areas:
 - NUnit EditMode tests
 - Git-based team workflow
 
-[Download Windows Build](https://github.com/Cautom/Cautom/releases/download/silenzzz-v1.0/Silenzzz.Videogame.zip)
+[Download Windows Build](https://github.com/Cautom/Cautom/releases/download/silenzzz-v1.0/Silenzzz.Videogame.zip) · [Project details](projects/silenzzz.md)
 
 ---
 
